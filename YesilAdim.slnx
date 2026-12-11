@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="YesilAdim.Core\YesilAdim.Core.csproj" />
+  <Project Path="YesilAdim.WinForms\YesilAdim.WinForms.csproj" />
+</Solution>
